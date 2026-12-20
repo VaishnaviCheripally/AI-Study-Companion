@@ -1,0 +1,23 @@
+Python Basics
+
+Python is a high-level, readable programming language used for web development, data analysis, automation, and artificial intelligence. Its simple syntax makes it a popular first language.
+
+Variables and Data Types
+
+A variable stores a value, such as a number, a string of text, or a boolean. Python figures out the type automatically. Common types are int, float, str, and bool.
+
+Lists
+
+A list is an ordered, changeable collection of items written in square brackets. Lists can be sliced, sorted, and extended with append. Python lists are used constantly to store collections of data.
+
+Dictionaries
+
+A dictionary stores key and value pairs in curly braces. It is ideal for counting things, because you can look up a value quickly by its key.
+
+Functions
+
+A function is a reusable block of code defined with the def keyword. Functions take parameters and can return a value. Good functions do one job and have a clear name.
+
+Files and Errors
+
+Python can read files with the open function. A with statement closes the file automatically. A try and except block handles errors, such as a missing file, without crashing the program.

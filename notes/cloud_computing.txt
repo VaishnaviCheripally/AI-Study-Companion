@@ -1,0 +1,27 @@
+Cloud Computing Overview
+
+Cloud computing is the delivery of computing services such as servers, storage, databases, networking, and software over the internet. Instead of owning physical hardware, organizations rent resources from a cloud provider and pay only for what they use.
+
+Benefits of the Cloud
+
+The main benefits of cloud computing are cost savings, scalability, speed, and reliability. A service can scale up during busy periods and scale down afterwards. Cloud providers also run data centers in many regions, which improves reliability.
+
+IaaS - Infrastructure as a Service
+
+IaaS provides virtual machines, storage, and networking on demand. The customer manages the operating system and applications, while the provider manages the physical hardware. Examples include Amazon EC2 and Google Compute Engine.
+
+PaaS - Platform as a Service
+
+PaaS provides a platform for developers to build and deploy applications without managing servers. The provider handles the operating system, runtime, and scaling. Examples include Google App Engine and Heroku.
+
+SaaS - Software as a Service
+
+SaaS delivers complete applications over the internet, usually through a web browser. Users do not install or maintain anything. Examples include Gmail, Google Docs, and Slack.
+
+Cloud Security
+
+Security in the cloud is a shared responsibility. The provider secures the underlying platform, and the customer secures their own data, access controls, and configuration. Strong passwords, encryption, and multi-factor authentication are basic security practices.
+
+Deployment Models
+
+A public cloud is shared by many customers, a private cloud is used by a single organization, and a hybrid cloud combines both. The right platform depends on cost, security needs, and compliance rules.
